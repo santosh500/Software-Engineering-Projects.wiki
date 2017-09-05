@@ -27,6 +27,9 @@
 <b>Main Page Part C.<b><br>
 <p>TThis shows the Home Page. It mentioned to add CSS, Bootstrap, and HTML elements, including audio and video. As a result, those features were added.</p><br>
 
+<b>Wireframes: </b>Can be viewed in <a>https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab2/Documentation/images/WireFrameImages</a>
+<br>
+<b>JSLint: </b>Can be viewed in <a>https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab2/Documentation/images/JSLintImages</a>
 
 <p><b>Resources and References</b></p>
 <p><b>Autocomplete Resource Reference 1: </b>https://stackoverflow.com/questions/45663518/how-do-i-use-googles-autocomplete-locations-api<br>
