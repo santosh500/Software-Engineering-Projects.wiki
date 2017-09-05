@@ -28,7 +28,7 @@
 <p>TThis shows the Home Page. It mentioned to add CSS, Bootstrap, and HTML elements, including audio and video. As a result, those features were added.</p><br>
 
 
-<p>Resources and References</p>
-<p>https://stackoverflow.com/questions/45663518/how-do-i-use-googles-autocomplete-locations-api
-https://developers.google.com/maps/documentation/javascript/examples/places-autocomplete-addressform#try-it-yourself
-https://stackoverflow.com/questions/12944329/add-onclick-function-to-a-submit-button</p>
+<p><b>Resources and References</b></p>
+<p><b>Autocomplete Resource Reference 1: <b>https://stackoverflow.com/questions/45663518/how-do-i-use-googles-autocomplete-locations-api<br>
+<p><b>Autocomplete Resource Reference 2: <b>https://developers.google.com/maps/documentation/javascript/examples/places-autocomplete-addressform#try-it-yourself<br>
+p><b>Javascript Reference for Form: <b>https://stackoverflow.com/questions/12944329/add-onclick-function-to-a-submit-button<br>
