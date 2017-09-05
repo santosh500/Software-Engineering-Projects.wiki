@@ -9,3 +9,13 @@
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/loginPage2.png"/>
 <b>Login Page Part B. <b><br>
 <p>This shows how the credentials work after registering credentials. After the user inputs values, that are wrong (pcharles2 is wrong instead of pcharles). This can be seen in the image above, and a message pops up showing an error. If the user enters the right credentials. It navigates to the Main Page.</p><br>
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/mainPage1.png"/>
+<b>Main Page Part A.  <b><br>
+<p>Shows the Main Page and displays the traffic layer, obtained from MapQuest. It also show the name that was registered under, which was saved in local storage. In this case it was “Paul Charles”.</p><br>
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/mainPageB.png/>
+<b>Main Page Part B: Autocomplete Feature<b><br>
+<p>This shows the autocomplete feature. In the autocomplete feature, even when you type the wrong name it shows possibilities. This is an example with “Kansas City”. This feature was utilized with Google Maps API.</p><br>
+
+
