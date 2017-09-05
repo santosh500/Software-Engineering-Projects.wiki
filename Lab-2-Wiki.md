@@ -14,7 +14,7 @@
 <b>Main Page Part A.  <b><br>
 <p>Shows the Main Page and displays the traffic layer, obtained from MapQuest. It also show the name that was registered under, which was saved in local storage. In this case it was “Paul Charles”.</p><br>
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/mainPageB.png/>
+<img src=https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/mainPageB.png"/>
 <b>Main Page Part B: Autocomplete Feature<b><br>
 <p>This shows the autocomplete feature. In the autocomplete feature, even when you type the wrong name it shows possibilities. This is an example with “Kansas City”. This feature was utilized with Google Maps API.</p><br>
 
