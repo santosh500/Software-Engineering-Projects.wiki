@@ -1,4 +1,4 @@
-<p>This demonstrates the different ways this lab was completed. It shows the different features of the Labs</p>
+<p>This demonstrates the way I completed this lab, including features as well as the documentation of the Labs</p>
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/loginPage1.png"/>
 <b>Login Page Part A.<b><br>
