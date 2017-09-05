@@ -1,1 +1,3 @@
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/loginPage1.png">
+<b>Login Page Part A.<b><br>
+<p>Login Page is the first Page that is accessed. It contains a Login button to verify the authentication credentials (stored in localStorage), and redirect to the Home Page. It contains a Register button that redirects to the Register Page. It then contains a Main button that redirects to the Main Page.</p>
