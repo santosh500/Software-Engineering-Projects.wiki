@@ -1,3 +1,11 @@
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/loginPage1.png">
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/loginPage1.png"/>
 <b>Login Page Part A.<b><br>
-<p>Login Page is the first Page that is accessed. It contains a Login button to verify the authentication credentials (stored in localStorage), and redirect to the Home Page. It contains a Register button that redirects to the Register Page. It then contains a Main button that redirects to the Main Page.</p>
+<p>Login Page is the first Page that is accessed. It contains a Login button to verify the authentication credentials (stored in localStorage), and redirect to the Home Page. It contains a Register button that redirects to the Register Page. It then contains a Main button that redirects to the Main Page.</p><br>
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/registerPage.png"/>
+<b>Register Page.<b><br>
+<p>The Register Page is what is used to enter the credentials into the local storage, which is regulated by Java. It includes Name, Username, Password (password type), Birth Date (date type). The Birth Date contains a date picker. The user submits the Register Page by clicking the “Submit” button to set the local storage values. In this situation the Name is “Paul Charles”, the Username is “pcharles”, and the Password is “student”</p><br>
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/loginPage2.png"/>
+<b>Login Page Part B. <b><br>
+<p>This shows how the credentials work after registering credentials. After the user inputs values, that are wrong (pcharles2 is wrong instead of pcharles). This can be seen in the image above, and a message pops up showing an error. If the user enters the right credentials. It navigates to the Main Page.</p><br>
