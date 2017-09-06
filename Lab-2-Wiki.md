@@ -40,3 +40,10 @@
 <p><b>Autocomplete Resource Reference 2: </b><a>https://developers.google.com/maps/documentation/javascript/examples/places-autocomplete-addressform#try-it-yourself</a><br>
 <p><b>Javascript Reference for Form: </b><a>https://stackoverflow.com/questions/12944329/add-onclick-function-to-a-submit-button</a><br>
 <p><b>Local Storage Code Reference: </b><a>https://www.w3schools.com/html/html5_webstorage.asp</a><br>
+<p><b>Mapquest Traffic API: </b><a>https://developer.mapquest.com/documentation/traffic-api/</a><br>
+<p><b>Mapquest API: </b><a><p><b>Mapquest Traffic API: </b><a>https://developer.mapquest.com/documentation/traffic-api/</a><br></a><br>
+<p><b>Local Storage Code Reference: </b><a>https://www.w3schools.com/html/html5_webstorage.asp</a><br>
+
+
+<p><b>Mapquest API Key: </b><a>EQKahFkQ73vIl5k0uoqE6tLTAfGZFUzU (didn't really use)</a><br>
+<p><b>Google Maps API Key: </b><a>AIzaSyAJ6FpiWdhh8d2qd5d9SDfVSPg_HEMUfmI (didn't really use see AutoComplete references)</a><br>
