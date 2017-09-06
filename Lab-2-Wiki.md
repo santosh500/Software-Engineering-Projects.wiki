@@ -36,7 +36,7 @@
 <p>Example of JSLint: </p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/JSLintImages/JSLintHomePage.png" />
 <p><b>Resources and References</b></p>
-<p><b>Autocomplete Resource Reference 1: </b>https://stackoverflow.com/questions/45663518/how-do-i-use-googles-autocomplete-locations-api<br>
-<p><b>Autocomplete Resource Reference 2: </b>https://developers.google.com/maps/documentation/javascript/examples/places-autocomplete-addressform#try-it-yourself<br>
-<p><b>Javascript Reference for Form: </b>https://stackoverflow.com/questions/12944329/add-onclick-function-to-a-submit-button<br>
+<p><b>Autocomplete Resource Reference 1: </b><a>https://stackoverflow.com/questions/45663518/how-do-i-use-googles-autocomplete-locations-api</a><br>
+<p><b>Autocomplete Resource Reference 2: </b><a>https://developers.google.com/maps/documentation/javascript/examples/places-autocomplete-addressform#try-it-yourself</a><br>
+<p><b>Javascript Reference for Form: </b><a>https://stackoverflow.com/questions/12944329/add-onclick-function-to-a-submit-button</a><br>
 <p><b>Local Storage Code Reference: </b><a>https://www.w3schools.com/html/html5_webstorage.asp</a><br>
