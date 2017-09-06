@@ -44,6 +44,6 @@
 <p><b>Mapquest API: </b><a><p><b>Mapquest Traffic API: </b><a>https://developer.mapquest.com/documentation/traffic-api/</a><br></a><br>
 <p><b>Local Storage Code Reference: </b><a>https://www.w3schools.com/html/html5_webstorage.asp</a><br>
 
-
+<p><b>**Note: </b>I didn't include the audio or video in the github due to size, but it is visible in my code.</p>
 <p><b>Mapquest API Key: </b><a>EQKahFkQ73vIl5k0uoqE6tLTAfGZFUzU (didn't really use)</a><br>
 <p><b>Google Maps API Key: </b><a>AIzaSyAJ6FpiWdhh8d2qd5d9SDfVSPg_HEMUfmI (didn't really use see AutoComplete references)</a><br>
