@@ -21,10 +21,11 @@
 <p>This shows the autocomplete feature. In the autocomplete feature, even when you type the wrong name it shows possibilities. This is an example with “Kansas City”. This feature was utilized with Google Maps API.</p><br>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/mainPageC.png"/>
 <b>Main Page Part C.<b><br>
-<p>TThis shows the Home Page. It mentioned to add CSS, Bootstrap, and HTML elements, including audio and video. As a result, those features were added.</p><br>
+<p>This shows an updated map of Kansas City with traffic information. </p><br>
+
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab2/Documentation/images/homePage.png"/>
 <b>Home Page Part A. <b><br>
-<p>This shows an updated map of Kansas City with traffic information. </p><br>
+<p>This shows the Home Page. It mentioned to add CSS, Bootstrap, and HTML elements, including audio and video. As a result, those features were added.</p><br>
 
 
 
