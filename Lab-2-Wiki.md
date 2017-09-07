@@ -42,6 +42,7 @@
 <p><b>Autocomplete Resource Reference 2: </b><a>https://developers.google.com/maps/documentation/javascript/examples/places-autocomplete-addressform#try-it-yourself</a><br>
 <p><b>Javascript Reference for Form: </b><a>https://stackoverflow.com/questions/12944329/add-onclick-function-to-a-submit-button</a><br>
 <p><b>Local Storage Code Reference: </b><a>https://www.w3schools.com/html/html5_webstorage.asp</a><br>
+<p><b>Local Storage Code Reference2 (used code and example for the Try It feature in W3 Schools): </b><a>https://www.w3schools.com/html/tryit.asp?filename=tryhtml5_webstorage_local</a><br>
 <p><b>Mapquest Traffic API: </b><a>https://developer.mapquest.com/documentation/traffic-api/</a><br>
 <p><b>Mapquest API for Layers (did the same for traffic, incidents, and market layer, same code and variables were used): </b><a>https://developer.mapquest.com/documentation/mapquest-js/v1.1/l-mapquest-incidents-layer/</a></p>
 <p><b>Mapquest Traffic API: </b><a>https://developer.mapquest.com/documentation/traffic-api/</a><br></a><br>
