@@ -26,10 +26,26 @@
 <h1>Mashup Application</h1>
 <p>For the Mashup Application, I created a single page that contained an input box for the user to enter a word. I then showed a part where the word is being outputed. </p>
 <br>
-<p>I then click on the dropdown and that translates the word based on what language was chosen. The code for this was taken from a resource online. That is shown below in the Resources and References list. This code did not require a Google Translate API code from the Developers Console. If that was to be used, it would be billed for $300/year. As a result, it was decided to use the Google API Translate Page feature and use tags to change a word. <b>Also, all three languages that were specified in the instructions (Spanish, Hindi, Arabic, as well as many others) were displayed in the dropdown. There this satisfies the bonus requirement</b></p>
+<p>I then click on the dropdown and that translates the word based on what language was chosen. The code for this was taken from a resource online. That is shown below in the Resources and References list. This code did not require a Google Translate API code from the Developers Console. If that was to be used, it would be billed for $300/year. As a result, it was decided to use the Google API Translate Page feature and use tags to change a word. <b>Also, all three languages that were specified in the instructions (Spanish, Hindi, Arabic, as well as many others) were displayed in the dropdown. Therefore this satisfies the bonus requirement</b></p>
 <br>
-<p>For the YouTube Data feature, I created a button to display the top trending video based on view count. The same word the user inputs in the input box, which was translated can also trigger the top trended video. That was the assumption from the instructions. There was source code used in this was from an online resource. Those references are located below and in my code I wrote. In the used source code, there was a reference to display this. It was assumed that "top-trending" was a sign of highest view count.Therefore view count was used as the parameter.  A YouTube Data API key was obtained from the Google Developers console.  That information is below: </p>
+<p>For the YouTube Data feature, I created a button to display the top trending video based on view count. The same word the user inputs in the input box, which was translated can also trigger the top trended video. That was the assumption from the instructions. There was source code used in this was from an online resource. Those references are located below and in my code I wrote. In the used source code, there was a reference to display this. It was assumed that "top-trending" was a sign of highest view count.Therefore view count was used as the parameter.  A YouTube Data API key was obtained from the Google Developers console.</p>
 <br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/mashup1.png"/>
+<p><b>Mashup Application A.<b> This shows the Mashup application look. As can be seen, it contains a UI interface for a word, a dropdown for language choice, and a button for YouTube searches.</p> 
+<br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/mashup2.png"/>
+<p><b>Mashup Application B.<b> This shows how a user can enter a word or sentence in the box. In this example, the word "car" is used.</p> 
+
+<br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/translate1.png"/>
+<p><b>Translation Application A.<b> This shows how a user can select several choices of languages from the Google Translate API.</p> 
+<br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/translate2.png"/>
+<p><b>Translation Application B.<b> This shows when the user translates the word, which is tranlated car to "coche" from English to Spanish.</p> 
+<br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/youtube1.png"/>
+<p><b>YouTube Application A.<b>This shows what happens when the user clicks the "Search YouTube" button. As a result, it displays the top trending video. The result shown is verified when searching the "view count" filter on YouTube.</p> 
+
 <p><b>Credentials (API Key) for YouTube Mashup Application</b></p>
 <p>API Key: AIzaSyAI_byjzhHQ3cXcpe70aXDjNVNgl1CCe-k</p>
 <p>**API was enabled in settings on Google Developers Console</p>
