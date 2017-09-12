@@ -3,19 +3,19 @@
 <p>Since API's were used throughout the Lab, a lot of code was reused from other sources. These locations of the code is shown in the source code and referenced towards the bottom of the Lab Report (Resources and References).</p>
 <br>
 <h1>Login Application</h1>
-<img src="https://github.com/santosh500/LabPrivate/blob/master/Documentation/images/loginPage1.png"/>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage1.png"/>
 <p><b>Login Application A.<b> This displays the base of how the Login Application looks. Since the lab instructions said to choose one of the "Social Networking Services", it was decided to use Google Developers Login API. </p> 
 
-<img src="https://github.com/santosh500/LabPrivate/blob/master/Documentation/images/loginPage3.png"/>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage2.png"/>
 <p><b>Login Application B.<b> This shows when the user clicks on the Google Sign In button under the title "Sign in with Google". As can be seen the automatic login shows up.</p> 
 
-<img src="https://github.com/santosh500/LabPrivate/blob/master/Documentation/images/loginPage2.png"/>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage3.png"/>
 <p><b>Login Application C.<b> This shows the next pop-up window for the password from Login Application B.</p> 
 
-<img src="https://github.com/santosh500/LabPrivate/blob/master/Documentation/images/loginPage4.png"/>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage4.png"/>
 <p><b>Login Application D.<b> This shows the Google Sign In button when the user is logged in. As can be seen, it says "Signed In"</p> 
 
-<img src="https://github.com/santosh500/LabPrivate/blob/master/Documentation/images/loginPage5.png"/>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage5.png"/>
 <p><b>Login Application E.<b> This shows the Google Sign In button after the user clicks the "Sign Out Google" button. As can be seen it signed the user out and displays "Sign In".</p> 
 
 <p><b>OAuth 2.0 Information for Login Application</b></p>
