@@ -50,6 +50,11 @@
 <p>API Key: AIzaSyAI_byjzhHQ3cXcpe70aXDjNVNgl1CCe-k</p>
 <p>**API was enabled in settings on Google Developers Console</p>
 <br>
+
+<p><b>WireFrames</b></p>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/WireFrames/Mashup%20Wire%20Frame.png"/>
+<br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/WireFrames/WireFrame%20Login%20Page.png"/>
 <p><b>References and Resources (references can also be found in README file in Lab 3)</b></p>
 <p>Google Developers Console: Received the Login key, ID, secret, and URI setup https://console.developers.google.com/apis/</p>
 <p>Google Developers Sign In Code for : <a>https://developers.google.com/identity/sign-in/web/ (reference also seen in code [loginPage.html])</a></p>
