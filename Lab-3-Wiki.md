@@ -65,3 +65,6 @@
 <p>Bootstrap References (Alert): <a>https://www.w3schools.com/jsref/met_win_alert.asp</a>
 <p>Bootstrap References (Input Type): <a>https://www.w3schools.com/bootstrap/bootstrap_forms_inputs.asp, https://www.w3schools.com/bootstrap/tryit.asp?filename=trybs_input_height&stacked=h, http://jsfiddle.net/MeycD/</a>
 <p>Bootstrap References (CSS-border and radius): <a>https://www.w3schools.com/cssref/css3_pr_border-radius.asp</a>
+<p>YouTube Image (Copyright by Google and YouTube) **This is not my image: <a>https://stackoverflow.com/questions/41142914/possible-to-remove-center-middle-red-youtube-play-button-form-iframe-embedded</a>
+
+
