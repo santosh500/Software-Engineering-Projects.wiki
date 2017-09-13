@@ -44,7 +44,7 @@
 <p><b>Translation Application B.<b> This shows when the user translates the word, which is tranlated car to "coche" from English to Spanish.</p> 
 <br>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/youtube1.png"/>
-<p><b>YouTube Application A.<b>This shows what happens when the user clicks the "Search YouTube" button. As a result, it displays the top trending video. The result shown is verified when searching the "view count" filter on YouTube.</p> 
+<p><b>YouTube Application A.</b>This shows what happens when the user clicks the "Search YouTube" button. As a result, it displays the top trending video. The result shown is verified when searching the "view count" filter on YouTube.</p> 
 <br>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/youtube2.png"/>
 <p><b>YouTube Application B.</b>This shows the highest viewed video on YouTube for the word "car". This was filtered by "View count". As can be seen, this is the same video that displayed from my mashup application. Therefore, this shows my YouTube feature worked correctly.</p> 
