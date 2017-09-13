@@ -47,7 +47,7 @@
 <p><b>YouTube Application A.<b>This shows what happens when the user clicks the "Search YouTube" button. As a result, it displays the top trending video. The result shown is verified when searching the "view count" filter on YouTube.</p> 
 <br>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/youtube2.png"/>
-<p><b>YouTube Application B.<b>This shows the highest viewed video on YouTube for the word "car". This was filtered by "View count". As can be seen, this is the same video that displayed from my mashup application. Therefore, this shows my YouTube feature worked correctly.</p> 
+<p><b>YouTube Application B.</b>This shows the highest viewed video on YouTube for the word "car". This was filtered by "View count". As can be seen, this is the same video that displayed from my mashup application. Therefore, this shows my YouTube feature worked correctly.</p> 
 <br>
 <p><b>Bonus Parts</b></p>
 <p>Arabic translation of "car"</p>
@@ -67,7 +67,7 @@
 <br>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/WireFrames/WireFrame%20Login%20Page.png"/>
 <br>
-<p><b>References and Resources (references can also be found in README file in Lab 3)</b></p>
+<p><b>References and Resources (references can also be found in README.txt file in Lab 3 [https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab3]) </b></p>
 <p>Google Developers Console: Received the Login key, ID, secret, and URI setup https://console.developers.google.com/apis/</p>
 <p>Google Developers Sign In Code for : <a>https://developers.google.com/identity/sign-in/web/ (reference also seen in code [loginPage.html])</a></p>
 <p>Google Developers Sign Out Code for : <a>https://developers.google.com/identity/sign-in/web/sign-in#get_profile_information </a>(reference also seen in code [loginPage.html])</p>
