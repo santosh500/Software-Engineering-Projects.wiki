@@ -45,6 +45,17 @@
 <br>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/youtube1.png"/>
 <p><b>YouTube Application A.<b>This shows what happens when the user clicks the "Search YouTube" button. As a result, it displays the top trending video. The result shown is verified when searching the "view count" filter on YouTube.</p> 
+<br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/youtube2.png"/>
+<p><b>YouTube Application B.<b>This shows the highest viewed video on YouTube for the word "car". This was filtered by "View count". As can be seen, this is the same video that displayed from my mashup application. Therefore, this shows my YouTube feature worked correctly.</p> 
+<br>
+<p><b>Bonus Parts</b></p>
+<p>Arabic translation of "car"</p>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/bonus_arabic.png"/>
+<br>
+<p>Hindi translation of "car"</p>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/bonus_hindi.png"/>
+
 
 <p><b>Credentials (API Key) for YouTube Mashup Application</b></p>
 <p>API Key: AIzaSyAI_byjzhHQ3cXcpe70aXDjNVNgl1CCe-k</p>
