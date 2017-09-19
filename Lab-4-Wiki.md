@@ -3,6 +3,30 @@
 
 
 <p>In this lab I created two applications. 
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/RegisterPage.PNG" />
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/RegisterPage2.PNG" />
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/LoginPage1.PNG" />
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleSignIn.PNG" />
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleSignIn2.PNG" />
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication1.PNG" />
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication1.PNG2" />
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication1.PNG3" />
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication1.PNG4" />
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication1.PNG5" />
+
+
+
+
 <br>
 <h3>References and Resources (references can also be found in README.txt file in Lab 3 [https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab4]) </h3>
 <p><b>Setting Up Google Auth Sign In</b></p>
