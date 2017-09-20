@@ -47,6 +47,7 @@
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication5.PNG" />
 <p><b>Application Page E: </b>The map displays the location, as can be seen in the image. This page also gives the option to go back to the original application page, with the button: "Back to Search".</p>
 
+<p><b>Wireframe Location: </b>https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab4/Documentation/WireFrames</p>
 
 
 <br>
