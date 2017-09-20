@@ -4,7 +4,7 @@
 
 <p>In Lab 4, I created an application that contained two major components. The first component was a Register/Login feature. The second component was primarily an application using the Google Places and Google Maps, which was from the  https://developers.google.com/. This website was located in the spreadsheet as one of the APIs that can be selected to use in this feature of the lab. As a result, it was decided to use a combination of both Google Maps API and Google Places, which were two API's contained in Google Developers.</p>
 
-<p>In terms of Login, the user can register using four fields. The Username and Password fields are then taken to the login page using the Intent and StartActivity feature of Android. After these fields are taken they are used to validate if the user did the login correctly with the right credentials. This was all executed using Java code, for determining the login was successfull. If the login failed, it will display a failed login message. The OAuth 2.0 sign-in used was Google. As a result, the user can login using their Google Account. This feature was implented successfull, and it is noted in the images.</p>
+<p>In terms of Login, the user can register using four fields. The Username and Password fields are then taken to the login page using the Intent and StartActivity feature of Android. After these fields are taken they are used to validate if the user did the login correctly with the right credentials. This was all executed using Java code, for determining the login was successfull. If the login failed, it will display a failed login message. The OAuth 2.0 sign-in used was Google. As a result, the user can login using their Google Account. This feature was implented successfully, and it is noted in the images.</p>
 
 <p>As for the application, the user can enter a location using the Google Places API, this contains an autocomplete feature. The user can then select the right option and confirm the location. The location details are then displayed in a separate activity. This was an activity I designed fully, and I used the API functions to execute this in Java. After that, the user can then view the location on a map using features from the Google Maps API.
 <br>
@@ -22,7 +22,7 @@
 <br>
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleSignIn2.PNG" />
-<p><b>Google Sign-In A: </b>This shows what happens when you click on the "Sign In with Google" button. The OAuth 2.0 is verified and it gives the user the abilit to login with User.</p>
+<p><b>Google Sign-In A: </b>This shows what happens when you click on the "Sign In with Google" button. The OAuth 2.0 is verified and it gives the user the ability to login with User.</p>
 <br>
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleSignIn.PNG" />
