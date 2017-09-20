@@ -14,7 +14,7 @@
 
 <br>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/RegisterPage2.PNG" />
-<p><b>Register Page B: </b>This shows the register page when it is filled with actual fields. The Username is "santosh500" and the Password is "santoshpaul". That is important for Login.</p>
+<p><b>Register Page B: </b>This shows the register page when it is filled with actual fields. The Username is "santosh500" and the Password is "paulsantosh". That is important for Login.</p>
 <br>
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/LoginPage1.PNG" />
