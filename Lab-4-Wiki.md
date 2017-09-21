@@ -51,7 +51,7 @@
 
 
 <br>
-<h3>References and Resources (references can also be found in README.txt file in Lab 3 [https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab4]) </h3>
+<h3>References and Resources (references can also be found in README.txt file in Lab 4 [https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab4]) </h3>
 <p><b>Setting Up Google Auth Sign In</b></p>
 <p>Package Name: https://stackoverflow.com/questions/8075162/what-should-be-the-package-name-of-android-app</p>
 <p>Video on Setup and SHA-1 Field: https://www.youtube.com/watch?v=usGfUfbF01s</p>
