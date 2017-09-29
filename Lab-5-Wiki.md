@@ -20,13 +20,13 @@
 <img src="https://github.com/santosh500/LabPrivate/blob/master/Images/mainPage3.PNG" height="160" width="400" />
 <p><b>Gallery Part B: </b>As can be seen here, the user can select a photo from the Gallery. In this situation, I will select the photo of the pizza.</p>
 <img src="https://github.com/santosh500/LabPrivate/blob/master/Images/mainPage4.jpeg" height="800" width="400"/>
-<p><b>Main Page B: </b>As can be seen, the user can now view the image that was selected as well show the word that was taken from Clarifai. The concept that was retrieved for this item was "pizza". It displays that under the phrase: "Search Word: ". The user will then click on the button "Search Item" to go to next activity.</p>
+<p><b>Main Page B: </b>As can be seen, the user can now view the image that was selected as well as show the word that was taken from Clarifai. The concept that was retrieved for this item was "pizza". It displays that under the phrase: "Search Word: ". The user will then click on the button "Search Item" to go to next activity.</p>
 <img src="https://github.com/santosh500/LabPrivate/blob/master/Images/mainPage5.jpeg" height="800" width="400"/>
 <p><b>Location Page A: </b>This shows the default location of the Location Page. The user is supposed to enter a City and State of the location of their choice.</p>
 <img src="https://github.com/santosh500/LabPrivate/blob/master/Images/mainPage6.jpeg" height="800" width="400"/>
-<p><b>Location Page B: </b>In this example the user posts the city and state of "Lawrence" and "KS".</p>
+<p><b>Location Page B: </b>In this example the user posts the city and state. In this example it was "Lawrence" and "KS".</p>
 <img src="https://github.com/santosh500/LabPrivate/blob/master/Images/mainPage67.jpeg" height="800" width="400"/>
-<p><b>Result Page A: </b>The result displays the store which is "HyVee Food & Drug" and the address which is "3504 Clinton Parkway". It also shows the item, descriptions, category (the category or genre the item relates to), and the aisle (which is where the item is located in at the store).</p>
+<p><b>Result Page A: </b>The result displays the store which is "HyVee Food & Drug" and the address, which is "3504 Clinton Parkway". It also shows the item, descriptions, category (the category or genre the item relates to), and the aisle (which is where the item is located in at the store).</p>
 
 <h1>Links</h1>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab5/Source">Source Code</a><br>
