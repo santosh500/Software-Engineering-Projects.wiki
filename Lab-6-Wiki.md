@@ -4,12 +4,19 @@
 <p>This Foursquare application code was based on Tutorial Lab 3 source code, but it was modified for this application and written to accommodate the purposes of this mashup (see Resources & References). The Google Knowledge Graph Search API had certain features that were obtained from their Documentation on the website. That code was modified and adapted to suit this mashup's purpose. As for the Ionic project, it was based off of one of the todoApp that was given in the Tutorial 6 Source code. The code was stripped and used as a template to build the core of my application from scratch. Plugins, hooks, and platforms were from the source code, but they were not used in my mashup. It was used more as a template. I referenced this in the Resources & References section.</p> 
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/web1.png"/>
+<p><b>Web Home Page A: </b>This shows how the basis of the Food Search Application looks like for the Home Page. The user clicks on the button "Click to Enter Food App" to enter the mashup application. </p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/web2.png"/>
+<p><b>Web Mashup Page A: </b>This shows how the Mashup Application shows up as. It comes up as a module. on the screen. It has great interactive features and looks. As can be seen, the user can input a food and location in the "Please Enter a food" and "Please Enter a location" fields. There is a button to display the results. That is "Display Food Results".</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/web3.png"/>
+<p><b>Web Mashup Page B: </b>This shows how the results of the Mashup Application. It shows the Google search results from Knowledge Graph Search API under "Top Google Search". The top food locations by Foursquare API are shown under "Top Food Locations".</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/android1.png"/>
+<p><b>Android Home Page A: </b>This shows how the basis of the Food Search Application looks like for the Home Page. This shows the top part before scrolling down.</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/android3.png"/>
+<p><b>Android Home Page B: </b>This shows what happens when scrolled down. The user clicks on the button "Click to Enter Food App" to enter the mashup application. </p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/android4.png"/>
+<p><b>Android Mashup Page A: </b>This shows how the Mashup Application shows up as. It comes up as a page rather than a module, like in the Web version. It has great interactive features and looks. As can be seen, the user can input a food and location in the "Please Enter a food" and "Please Enter a location" fields. There is a button to display the results. That is "Display Food Results".</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/android5.png"/>
+<p><b>Android Mashup Page B: </b>This shows how the results of the Mashup Application. It shows the Google search results from Knowledge Graph Search API under "Top Google Search". The top food locations by Foursquare API are shown under "Top Food Locations".</p>
 
 
 <h1>Resources & References</h1>
