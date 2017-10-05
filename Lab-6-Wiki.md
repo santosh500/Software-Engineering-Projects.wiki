@@ -9,6 +9,8 @@
 <p><b>Web Mashup Page A: </b>This shows how the Mashup Application shows up as. It comes up as a module. on the screen. It has great interactive features and looks. As can be seen, the user can input a food and location in the "Please Enter a food" and "Please Enter a location" fields. There is a button to display the results. That is "Display Food Results".</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/web3.png"/>
 <p><b>Web Mashup Page B: </b>This shows how the results of the Mashup Application. It shows the Google search results from Knowledge Graph Search API under "Top Google Search". The top food locations by Foursquare API are shown under "Top Food Locations".</p>
+
+<h1>Demo</h1>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/android1.png"/>
 <p><b>Android Home Page A: </b>This shows how the basis of the Food Search Application looks like for the Home Page. This shows the top part before scrolling down.</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/android3.png"/>
@@ -17,7 +19,8 @@
 <p><b>Android Mashup Page A: </b>This shows how the Mashup Application shows up as. It comes up as a page rather than a module, like in the Web version. It has great interactive features and looks. As can be seen, the user can input a food and location in the "Please Enter a food" and "Please Enter a location" fields. There is a button to display the results. That is "Display Food Results".</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/android5.png"/>
 <p><b>Android Mashup Page B: </b>This shows how the results of the Mashup Application. It shows the Google search results from Knowledge Graph Search API under "Top Google Search". The top food locations by Foursquare API are shown under "Top Food Locations".</p>
-
+<h1>Unit Testing</h1>
+<p>Unit testing is important to software development. As a result, Unit tests were created to test the app. The unit tests were composed using Karma as a config test suite, and applying the Jasmine framework. The tests are located in the file: 
 
 <h1>Resources & References</h1>
 <p><b>FourSquare Credentials</b> https://foursquare.com/developers/app/Z2TN2KU0NO0KFPAQT4AXV1UHCAT4YTPGITT2TFDJQMRGCOOQ</p>
