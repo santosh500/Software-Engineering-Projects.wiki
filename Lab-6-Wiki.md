@@ -20,7 +20,7 @@
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/android5.png"/>
 <p><b>Android Mashup Page B: </b>This shows how the results of the Mashup Application. It shows the Google search results from Knowledge Graph Search API under "Top Google Search". The top food locations by Foursquare API are shown under "Top Food Locations".</p>
 <h1>Unit Testing</h1>
-<p>Unit testing is important to software development. As a result, Unit tests were created to test the app. The unit tests were composed using Karma as a config test suite, and applying the Jasmine framework. The tests in the code are located <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Source/mainApp/www/tests/unit_tests.js">here</a>.
+<p>Unit testing is important to software development. As a result, Unit tests were created to test the app. The unit tests were composed using Karma as a config test suite via a NodeJS command line, and applying the Jasmine framework to write the tests. The tests in the code are located <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Source/mainApp/www/tests/unit_tests.js">here</a>.
 The tests include: <br>
 * <b>Test 1</b> Verify if length of a loop ends: This was relevant to my mashup, because it makes sure that the loops I had in my code were accurate.<br>
 * <b>Test 2</b> Verify if String is Same as URL: This was relevant to my mashup since I took in a lot of URLs from web services for Foursquare and Knowledge Graph to get my results.<br>
@@ -38,7 +38,7 @@ The tests include: <br>
 
 <h1>Links</h1>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab6/Source/mainApp">Source Code</a><br>
-<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Source/mainApp/www/tests/unit_tests.js">Unit Test Code</a><br>
+<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Source/mainApp/www/tests/unit_tests.js">Unit Test Suite Code</a><br>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/README.txt">Resources & References (README)</a><br>
 
 <h1>Resources & References</h1>
