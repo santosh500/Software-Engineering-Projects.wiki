@@ -24,7 +24,7 @@
 The tests include: <br>
 * <b>Test 1</b> Verify if length of a loop ends: This was relevant to my mashup, because it makes sure that the loops I had in my code were accurate.<br>
 * <b>Test 2</b> Verify if String is Same as URL: This was relevant to my mashup since I took in a lot of URLs from web services for Foursquare and Knowledge Graph to get my results.<br>
-* <b>Test 3</b>-Validate that Google Search and Foursquare gives 5 values: This was relevant to my mashup, because it makes sure that I am getting the right number of results from the web service to display for Foursquare and Knowledge Graph API.<br>
+* <b>Test 3</b> Validate that Google Search and Foursquare gives 5 values: This was relevant to my mashup, because it makes sure that I am getting the right number of results from the web service to display for Foursquare and Knowledge Graph API.<br>
 * <b>Test 4</b> Validate Google and Foursquare Strings: This was relevant to my mashup since I took in strings and make sure that the first two tests were validated. This was a fourth test to validate Test 2 and Test 3.<br><br>
 <p>Images for Tests</p><br>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/UnitTests/unitTests1.PNG"/><br>
@@ -40,3 +40,5 @@ The tests include: <br>
 <p><b>FourSquare Credentials</b> https://foursquare.com/developers/app/Z2TN2KU0NO0KFPAQT4AXV1UHCAT4YTPGITT2TFDJQMRGCOOQ</p>
 <p><b>Ionic API Reference</b> http://ionicframework.com/docs/v1/components/#header</p>
 <p><b>Google Knowledge Graph API Search (Used and referenced in Code)</b> https://developers.google.com/knowledge-graph/</p>
+<p><b>CS5551 Tutorial 3 Source Code (Used and referenced for the foursquare application, but used for specific purpose, see code reference for more details)</b> CS5551 Tutorial 3 Source Code: CS5551_T3-WebMashUp-Part1\CS5551_T3-WebMashUp\MashUp\app\app.js (no URL/website resource)</p>
+<p><b>CS5551 Tutorial 6 Source Code (Used and referenced as a template and was stripped and built for my mashup application see code reference for more details)</b> CS5551 Tutorial 3 Source Code: CS5551_Tutorial6_SourceCode\CS5551_Tutorial6_SourceCode\todoApp (no URL/website resource)</p>
