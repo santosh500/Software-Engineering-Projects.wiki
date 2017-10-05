@@ -25,7 +25,17 @@ The tests include: <br>
 * <b>Test 1</b> Verify if length of a loop ends: This was relevant to my mashup, because it makes sure that the loops I had in my code were accurate.<br>
 * <b>Test 2</b> Verify if String is Same as URL: This was relevant to my mashup since I took in a lot of URLs from web services for Foursquare and Knowledge Graph to get my results.<br>
 * <b>Test 3</b>-Validate that Google Search and Foursquare gives 5 values: This was relevant to my mashup, because it makes sure that I am getting the right number of results from the web service to display for Foursquare and Knowledge Graph API.<br>
-* <b>Test 4</b> Validate Google and Foursquare Strings: This was relevant to my mashup since I took in strings and make sure that the first two tests were validated. This was a fourth test to validate Test 2 and Test 3.<br>
+* <b>Test 4</b> Validate Google and Foursquare Strings: This was relevant to my mashup since I took in strings and make sure that the first two tests were validated. This was a fourth test to validate Test 2 and Test 3.<br><br>
+<p>Images for Tests</p><br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/UnitTests/unitTests1.PNG"/><br>
+<p><b>Karma Test Configuration and Setup: </b>This shows how the NodeJS command line when I created the Karma config file and setting it up.</p><br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/UnitTests/unitTests2.PNG"/><br>
+<p><b>Karma/Jasmine Test Results: </b>This shows the results of the unit tests. As can be seen, all four passed successfully.</p><br>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Documentation/img/UnitTests/unitTests3.PNG"/><br>
+<p><b>Karma Chrome Result: </b>This shows that Chrome gets activated and displayed when running the tests.</p><br>
+
+<p>As a result, all four of the tests passed successfully.</p><br>
+
 <h1>Resources & References</h1>
 <p><b>FourSquare Credentials</b> https://foursquare.com/developers/app/Z2TN2KU0NO0KFPAQT4AXV1UHCAT4YTPGITT2TFDJQMRGCOOQ</p>
 <p><b>Ionic API Reference</b> http://ionicframework.com/docs/v1/components/#header</p>
