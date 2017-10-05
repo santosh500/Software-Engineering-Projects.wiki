@@ -27,5 +27,6 @@ The tests include: <br>
 * <b>Test 3</b>-Validate that Google Search and Foursquare gives 5 values: This was relevant to my mashup, because it makes sure that I am getting the right number of results from the web service to display for Foursquare and Knowledge Graph API.<br>
 * <b>Test 4</b> Validate Google and Foursquare Strings: This was relevant to my mashup since I took in strings and make sure that the first two tests were validated. This was a fourth test to validate Test 2 and Test 3.<br>
 <h1>Resources & References</h1>
-<p><b><a href="https://foursquare.com/developers/app/Z2TN2KU0NO0KFPAQT4AXV1UHCAT4YTPGITT2TFDJQMRGCOOQ" value="FourSquare Credentials"/></b> https://foursquare.com/developers/app/Z2TN2KU0NO0KFPAQT4AXV1UHCAT4YTPGITT2TFDJQMRGCOOQ</p>
-http://ionicframework.com/docs/v1/components/#header
+<p><b>FourSquare Credentials</b> https://foursquare.com/developers/app/Z2TN2KU0NO0KFPAQT4AXV1UHCAT4YTPGITT2TFDJQMRGCOOQ</p>
+<p><b>Ionic API Reference</b> http://ionicframework.com/docs/v1/components/#header</p>
+<p><b>Google Knowledge Graph API Search (Used and referenced in Code)</b> https://developers.google.com/knowledge-graph/</p>
