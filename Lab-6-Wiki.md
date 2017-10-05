@@ -36,6 +36,10 @@ The tests include: <br>
 
 <p>As a result, all four of the tests passed successfully.</p><br>
 
+<h1>Links</h1>
+<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab6/Source/mainApp">Source Code</a><br>
+<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab6/Source/mainApp/www/tests/unit_tests.js">Unit Test Code</a><br>
+
 <h1>Resources & References</h1>
 <p><b>FourSquare Credentials</b> https://foursquare.com/developers/app/Z2TN2KU0NO0KFPAQT4AXV1UHCAT4YTPGITT2TFDJQMRGCOOQ</p>
 <p><b>Ionic API Reference</b> http://ionicframework.com/docs/v1/components/#header</p>
