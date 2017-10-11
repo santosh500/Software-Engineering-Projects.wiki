@@ -27,7 +27,7 @@
 <br>
 <h1>Links</h1>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab7/Source">Source Code</a><br>
-<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab7/Documentation/images">Images</a><br>
+<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab7/Documentation/img">Images</a><br>
 
 <h1>Resources And References</h1>
 <p>Code and practices were derived from these resources.</p>
