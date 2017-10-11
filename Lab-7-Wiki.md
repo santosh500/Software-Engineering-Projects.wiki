@@ -22,6 +22,8 @@
 <p><b>YSlow Result B: </b>This shows the Components Results for YSlow. This displays the types of documents, images, and files associated with YSlow.</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/web5.png" />
 <p><b>YSlow Result C: </b>This shows the Statistics Results for YSlow. This displays the total weight of the HTTP Requests. As can be seen, a lot of it is being utilized from JavaScript.</p>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/imageDeployed.jpeg" />
+<p><b>Image Deployed on Device: </b>This shows that the image was successfully deployed on my Android Device. It shows by the Ionic application icon: CS551_Lab7.</p>
 <br>
 <h1>Resources And References</h1>
 <p>Code and practices were derived from these resources.</p>
