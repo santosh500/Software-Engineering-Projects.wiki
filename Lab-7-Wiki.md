@@ -1,6 +1,6 @@
 <h1>Background</h1>
 <br>
-<p>In Lab 7, the task was to modify the application from Lab 6 and implement a Cordova plugin from: <a href="http://ngcordova.com/docs/plugins/">http://ngcordova.com/docs/plugins/</a> The plugin that was decided to be used was <a href="http://ngcordova.com/docs/plugins/dialogs/">Dialogs</a></p> The way in which the dialog plugin was implemented was by creating a prompt when the application opens, and allows for the user to input their name. Then their name title will be displayed on the screen called: "Hello " + name. The second task was to implement and analyze the performance of the application and HTML pages. This was done by using the plugin YSlow. This plugin was downloaded and was run on the browser. This yielded results that include Gradle, Components, and Statistics. The third task was to transfer the application to a mobile device. This was done by obtaining the apk from the output folder after the application is built from Cordova. This apk file is then transferred to the device and installed. Images of this is shown below
+<p>In Lab 7, the task was to modify the application from Lab 6 and implement a Cordova plugin from: <a href="http://ngcordova.com/docs/plugins/">http://ngcordova.com/docs/plugins/</a> The plugin that was decided to be used was <a href="http://ngcordova.com/docs/plugins/dialogs/">Dialogs</a></p> The way in which the dialog plugin was implemented was by creating a prompt when the application opens, and allows for the user to input their name. Then their name title will be displayed on the screen called: "Hello " + name. The second task was to implement and analyze the performance of the application and HTML pages. This was done by using the plugin YSlow. This plugin was downloaded and was run on the browser. This yielded results that include Gradle, Components, and Statistics. YSlow is utilized for each HTML page. Since my application was one HTML page and a modal, it was only utilized for the one HTML page. The third task was to transfer the application to a mobile device. This was done by obtaining the apk from the output folder after the application is built from Cordova. This apk file is then transferred to the device and installed. Images of this is shown below. Overall, these tasks were not too difficult to complete. To verify that my app was installed on my device, 
 <br>
 <p></p>
 
@@ -10,6 +10,7 @@
 <p><b>Android Device Prompt B: </b>This shows the user inputting a value for their name. As a result the user put the name "Paul Charles".</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/FinalResult.jpeg" height="700" width="360"/>
 <p><b>Android Device Display: </b>This shows the result from the prompt. As a result, it displays "Hello Paul Charles".</p>
+<br>
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/web1.png" />
 <p><b>Web Device Prompt: </b>This shows the prompt that says "Enter Your name". The user then inputs "Paul Charles".</p>
@@ -21,3 +22,13 @@
 <p><b>YSlow Result B: </b>This shows the Components Results for YSlow. This displays the types of documents, images, and files associated with YSlow.</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/web5.png" />
 <p><b>YSlow Result C: </b>This shows the Statistics Results for YSlow. This displays the total weight of the HTTP Requests. As can be seen, a lot of it is being utilized from JavaScript.</p>
+<br>
+<h1>Resources And References</h1>
+<p>Code and practices were derived from these resources.</p>
+<br>
+Installing Dialog and other Features: https://www.tutorialspoint.com/cordova/cordova_dialogs.htm
+<br>
+Cordova Plugins and Code Used: http://ngcordova.com/docs/plugins/dialogs/
+<br>
+Prompt code: https://www.w3schools.com/jsref/met_win_prompt.asp
+<br>
