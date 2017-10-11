@@ -6,7 +6,7 @@
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/Image1.jpeg" height="700" width="360"/>
 <p><b>Android Device Prompt: </b>This shows the prompt that says "Enter Your name". As a result, the user will input their name.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/EnterName.jpeg" height="700" width="360"/>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/nameFill.jpeg" height="700" width="360"/>
 <p><b>Android Device Prompt 2: </b>This shows the user inputting a value for their name. As a result the user put the name "Paul Charles".</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/FinalResult.jpeg" height="700" width="360"/>
 
