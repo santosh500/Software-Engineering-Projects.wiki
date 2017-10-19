@@ -15,9 +15,9 @@
 <p><b>Example 2 Results: </b>This shows the JSON output from the API for the value "apple". As can be seen, the Google Knowledge Search API results gave the results for Apple, the technology company, rather than apple as in food.</p>
 <h3>Extra Images</h3>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/edamamJSON.PNG"/>
-<p><b>Edamam JSON Result Comparision: </b>This shows the JSON output for Edamam from Example 1 (pizza) is the same. As a the information from my API. As a result this shows accuracy. the API for the value "apple". </p>
+<p><b>Edamam JSON Result Comparision: </b>This shows the JSON output for Edamam from Example 1 (pizza) is the same. As a the information from my API. As a result this shows accuracy for the value "pizza". </p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/googleJSON.PNG"/>
-<p><b>Google Knowledge Graph JSON Result Comparision: </b>This shows the JSON output for Knowledge Graph from Example 1 (pizza) is the same. As a the information from my API. As a result this shows accuracy. the API for the value "apple". </p>
+<p><b>Google Knowledge Graph JSON Result Comparision: </b>This shows the JSON output for Knowledge Graph from Example 1 (pizza) is the same. As a the information from my API. As a result this shows accuracy for the value "pizza". </p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/localhost.PNG"/>
 <p><b>Localhost Private Server: </b>This shows how my API works privately. It calls the localhost and port 8010 to execute it. </p>
 
