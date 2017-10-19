@@ -32,7 +32,7 @@
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab8/Documentation/img">Images</a><br>
 
 <h1>Resources & References</h1>
-<p><b>Node.js Basics</b> <a href="https://www.youtube.com/playlist?list=PL55RiY5tL51oGJorjEgl6NVeDbx_fO5jR">https://www.youtube.com/playlist?list=PL55RiY5tL51oGJorjEgl6NVeDbx_fO5jR</a> </p>
+<p><b>Node.js Basics</b> <a href="https://www.youtube.com/playlist?list=PL55RiY5tL51oGJorjEgl6NVeDbx_fO5jR">https://www.youtube.com/playlist?list=PL55RiY5tL51oGJorjEgl6NVeDbx_fO5jR</a>
 (Main video for the template and code that was used and implemented for the lab assignment)</p>
 <p><b>nodejs-basics-tutorial</b> <a href="https://github.com/mschwarzmueller/nodejs-basics-tutorial/tree/master/07-get-post">https://github.com/mschwarzmueller/nodejs-basics-tutorial/tree/master/07-get-post</a> (Main GitHub for the template and code that was used and implemented for the lab assignment)</p>
 <p><b>CS5551 Tutorial 8 Source Code (Used and referenced as a template and was stripped and built for my API private REST service see code reference for more details)</b></p>
