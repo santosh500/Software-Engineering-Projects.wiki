@@ -1,6 +1,6 @@
 <h1>Background</h1>
 <br>
-<p>In Lab 9, the task was to create REST services for CRUD operation in MongoDB for any API. As a result, it was decided to use the Google Knowledge Graph Search API. The way in which the application worked was that the user could input values for insert, search, update, and delete. The code for the application was taken from my Lab 8. As a result, I used the project I did from Lab 8 to set up the REST services for this. I also used code from Tutorial 9 Source Code given in class for the MongoDB functions. That is referenced in the code. In order to complete this lab, I created a MongoDB account in mLab. I then created a db inside my account. Images of this are shown in my demo of the database. I then created the four aspects of the CRUD operation in order to complete the lab. I created back end features for insert, search, and delete. This can be seen in the demo. I also uploaded this on Heroku, my link to the website is: <a href="https://paulcharles-lab9.herokuapp.com/">https://paulcharles-lab9.herokuapp.com/</a>: </p>
+<p>In Lab 9, the task was to create REST services for CRUD operation in MongoDB for any API. As a result, it was decided to use the Google Knowledge Graph Search API. The way in which the application worked was that the user could input values for insert, search, update, and delete. The code for the application was taken from my Lab 8. As a result, I used the project I did from Lab 8 to set up the REST services for this. I also used code from Tutorial 9 Source Code given in class for the MongoDB functions. That is referenced in the code. In order to complete this lab, I created a MongoDB account in mLab. I then created a db inside my account. Images of this are shown in my demo of the database. I then created the four aspects of the CRUD operation in order to complete the lab. I created back end features for insert, search, and delete. This can be seen in the demo. I also uploaded this on Heroku, my link to the website is: <a href="https://paulcharles-lab9.herokuapp.com/">https://paulcharles-lab9.herokuapp.com/</a>. </p>
 <br>
 <p></p>
 <h1>Demo</h1>
@@ -27,6 +27,7 @@
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab9/Source">Source Code</a><br>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab9/Documentation/img">Images</a><br>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab9/README.txt">README (Resources and References)</a><br>
+<a href="https://paulcharles-lab9.herokuapp.com/">Heroku App Location</a><br>
 
 <h1>Resources And References</h1>
 <p>Code and practices were derived from these resources.</p>
