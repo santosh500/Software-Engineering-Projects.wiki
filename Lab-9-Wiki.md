@@ -33,6 +33,7 @@
 <b>Tutorial 9 Source Code: MongoDB: Tutorial 10_MeanStack (used and referenced, stripped and built for the application I created for Lab 8.)</b>
 <br>
 <b>CS5551 Tutorial 8 Source Code (Used and referenced as a template and was stripped and built for my API private REST service see code reference for more details)</b>
+<br>
 Cordova Plugins and Code Used: <a href="https://github.com/mschwarzmueller/nodejs-basics-tutorial"/a>
 <br>
 <p><b>Node.js Basics</b> <a href="https://www.youtube.com/playlist?list=PL55RiY5tL51oGJorjEgl6NVeDbx_fO5jR">https://www.youtube.com/playlist?list=PL55RiY5tL51oGJorjEgl6NVeDbx_fO5jR</a>
