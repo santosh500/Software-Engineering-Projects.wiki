@@ -3,26 +3,14 @@
  The second API chosen was Google Knowledge Graph Search API, which is a knowledge service. Since the goal was to produce a private REST API service, the overall application looks very simple because the goal was to show that the service is good enough to yield results for both services. As a result, the REST API that I produced gives the JSON information to the user for any food type. The JSON information that is given from Edamam is the label as well as the five top ingredients (measures) associated with the food. The JSON information from Google Knowledge Graph Service API yields the name, type, description, detailed description, and result score (a rating for how many online search results from Google). As a result, it shows a lot of information that can be useful in any API for food and general search. For our project (Team 2), it can be used to allow for the user to search for items and food and obtain results. That will help for the group/event feature of our project. It was also private and ran on my 8010 port in my localhost. </p> <br> <p>For this lab, I used an online template from a video series I watched on Node JS in YouTube. I used that template to develop my private REST service, so the templated code is referenced and utilized and based off that template. But the logic, design, and implementation code is originally mine. I also used some code from the lab source code for this project. See the References and Resources as well as Source Code. </p><br>
 <h1>Demo</h1>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo4.PNG"/>
-<p><b>UI Page: </b>This shows the interface that the user will utilize to input data. Since the goal of this lab was to create an API, the UI was simple because the goal of it is to show results.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/pizzaWord.png"/>
+<p><b>Main Page: </b>This shows how the general UI looks.</p>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo2.PNG"/>
 <p><b>Example 1 Input: </b>This shows the user putting the value "pizza" to obtain API results.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/pizzaJSON.png"/>
+<img src=https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo3.PNG"/>
 <p><b>Example 1 Results: </b>This shows the JSON output from the API for the value "pizza".</p>
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/appleWord.png"/>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo1.PNG"/>
 <p><b>Example 2 Input: </b>This shows the user putting the value "apple" to obtain API results.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/appleJSON.png"/>
-<p><b>Example 2 Results: </b>This shows the JSON output from the API for the value "apple". As can be seen, the Google Knowledge Search API results gave the results for Apple, the technology company, rather than apple as in food.</p>
-<h3>Extra Images</h3>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/edamamJSON.PNG"/>
-<p><b>Edamam JSON Result Comparision: </b>This shows the JSON output for Edamam from Example 1 (pizza) is the same. As a the information from my API. As a result this shows accuracy for the value "pizza". </p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/googleJSON.PNG"/>
-<p><b>Google Knowledge Graph JSON Result Comparision: </b>This shows the JSON output for Knowledge Graph from Example 1 (pizza) is the same as the information from my API. As a result this shows accuracy for the value "pizza". </p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab8/Documentation/img/localhost.PNG"/>
-<p><b>Localhost Private Server: </b>This shows how my API works privately. It calls the localhost and port 8010 to execute it. </p>
-
-
-
 
 
 
