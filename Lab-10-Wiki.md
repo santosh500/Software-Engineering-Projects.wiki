@@ -5,12 +5,13 @@
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo4.PNG"/>
 <p><b>Main Page: </b>This shows how the general UI looks.</p>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo2.PNG"/>
-<p><b>Example 1 Input: </b>This shows the user putting the value "pizza" to obtain API results.</p>
-<img src=https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo3.PNG"/>
-<p><b>Example 1 Results: </b>This shows the JSON output from the API for the value "pizza".</p>
+<p><b>Food Input: </b>This shows the user putting the value "pizza".</p>
+
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo3.PNG"/>
+<p><b>Location Input: </b>This shows the user putting the value "Houston".</p>
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo1.PNG"/>
-<p><b>Example 2 Input: </b>This shows the user putting the value "apple" to obtain API results.</p>
+<p><b>Results: </b>This shows the results from the API.</p>
 
 
 
@@ -20,6 +21,11 @@
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab10/Documentation/img">Images</a><br>
 
 <h1>Resources & References</h1>
+<br>
+<p><b>CS5551 Tutorial 8 Source Code (Used and referenced as a template and was stripped and built for my API private REST service see code reference for more details)</b></p>
+<br>
+<p><b>CS5551 Tutorial 10 Source Code (Used and referenced as a template and was stripped and built for my API private REST service see code reference for more details)</b></p>
+<br>
 <p><b>Node.js Basics</b> <a href="https://www.youtube.com/playlist?list=PL55RiY5tL51oGJorjEgl6NVeDbx_fO5jR">https://www.youtube.com/playlist?list=PL55RiY5tL51oGJorjEgl6NVeDbx_fO5jR</a>
 (Main video for the template and code that was used and implemented for the lab assignment)</p>
 <p><b>nodejs-basics-tutorial</b> <a href="https://github.com/mschwarzmueller/nodejs-basics-tutorial/tree/master/07-get-post">https://github.com/mschwarzmueller/nodejs-basics-tutorial/tree/master/07-get-post</a> (Main GitHub for the template and code that was used and implemented for the lab assignment)</p>
