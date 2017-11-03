@@ -15,12 +15,14 @@
 <p><b>Location Results: </b>This shows the results from the application.</p>
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/image1.png"/>
-<p><b>Node JS Application 1: </b>Enter values for Update</p>
+<p><b>Heroku-Node JS Application 1: </b>Enter values for Update</p>
 
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/image2.png"/>
-<p><b>Node JS Application Results: </b>This shows the results from the API for Node JS.</p>
+<p><b>Heroku-Node JS Application Results: </b>This shows the results from the API for Node JS.</p>
 
 <h1>Links</h1>
+
+<a href="https://paulcharles-lab9.herokuapp.com/">Heroku Link</a><br>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab10/Source/Lab10_Code">Source Code</a><br>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/README.txt">Resources & References (README)</a><br>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab10/Documentation/img">Images</a><br>
