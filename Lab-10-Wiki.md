@@ -1,7 +1,7 @@
 <h1>Background</h1>
 <p>This lab assignment deals with creating a REST application on Android Smartwatch. For this, I decided to use the Foursquare API and implement it in Android. The next part was to take a Node JS application and move it to Heroku. I completed this in Lab 9, but I redid it for this lab. </p>
 <p> The code written for the Smartwatch application is derived and based off of the Code written for Tutorial 10 Source Code. As a result, it was used as a template, but the code was primarily written by me.</p>
-<p>For the Node JS application, I used the code i worte in Lab 8 and 9 and moved it to Heroku. The link is:</p><br>
+<p>For the Node JS application, I used the code I wrote in Lab 8 and 9 and moved it to Heroku. The link is: <a href="https://paulcharles-lab9.herokuapp.com/">https://paulcharles-lab9.herokuapp.com/</a>. I showed what the application can do in my previous lab <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/wiki/Lab-9-Wiki">(Lab 9)</a>, feel free to look at that Wiki for more details. I just changed some of the update features in this version of the Node JS application. That lab was referenced from my Lab 9 source code.</p><br>
 <h1>Demo</h1>
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo4.PNG"/>
 <p><b>Main Page: </b>This shows how the general UI looks.</p>
@@ -11,10 +11,11 @@
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo3.PNG"/>
 <p><b>Location Input: </b>This shows the user putting the value "Houston".</p>
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo1.PNG"/>
-<p><b>Results: </b>This shows the results from the API.</p>
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/image1.PNG"/>
+<p><b>Node JS Application 1: </b>Enter values for Update</p>
 
-
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/image2.PNG"/>
+<p><b>Node JS Application Results: </b>This shows the results from the API for Node JS.</p>
 
 <h1>Links</h1>
 <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab10/Source/Lab10_Code">Source Code</a><br>
