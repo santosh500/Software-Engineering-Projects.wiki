@@ -11,6 +11,9 @@
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo3.PNG"/>
 <p><b>Location Input: </b>This shows the user putting the value "Houston".</p>
 
+<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/photo1.PNG"/>
+<p><b>Location Results: </b>This shows the results from the application.</p>
+
 <img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab10/Documentation/img/image1.png"/>
 <p><b>Node JS Application 1: </b>Enter values for Update</p>
 
