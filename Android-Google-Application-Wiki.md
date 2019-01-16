@@ -1,8 +1,8 @@
-<h1>Lab 4: Android</h1>
+<h1>Android Google Application </h1>
 
 
 
-<p>In Lab 4, I created an application that contained two major components. The first component was a Register/Login feature. The second component was primarily an application using the Google Places and Google Maps, which was from the  https://developers.google.com/. This website was located in the spreadsheet as one of the APIs that can be selected to use in this feature of the lab. As a result, it was decided to use a combination of both Google Maps API and Google Places, which were two API's contained in Google Developers.</p>
+<p>I created an application that contained two major components. The first component was a Register/Login feature. The second component was primarily an application using the Google Places and Google Maps, which was from the  https://developers.google.com/. This website was located in the spreadsheet as one of the APIs that can be selected to use in this feature of the lab. As a result, it was decided to use a combination of both Google Maps API and Google Places, which were two API's contained in Google Developers.</p>
 
 <p>In terms of Login, the user can register using four fields. The Username and Password fields are then taken to the login page using the Intent and StartActivity feature of Android. After these fields are taken they are used to validate if the user did the login correctly with the right credentials. This was all executed using Java code, for determining the login was successfull. If the login failed, it will display a failed login message. The OAuth 2.0 sign-in used was Google. As a result, the user can login using their Google Account. This feature was implented successfully, and it is noted in the images.</p>
 
