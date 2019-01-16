@@ -1,4 +1,4 @@
-<h1>Lab 1 Documentation</h1>
+<h1>GitHub Tutorial Documentation</h1>
 
 <p>Part 1: The first question is drawing a class diagram to show and explain how a hospital system works from a programming perspective. I did this by showing how the hospital is comprised of people, which are either patients or doctors, which are then divided into teams of doctors or wards of patients. The UML diagram is available on my GitHub account. It was assumed that the patients and doctors were aggregation of hospitals. It was also assumed that all the variables were private (-) and the methods are public (+). Firms and Wards were associations of Hospitals was another assumption. The UML Diagram is located in: 
 •	https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Documentation/HospitalManagement_UMLClassDiagram.png
