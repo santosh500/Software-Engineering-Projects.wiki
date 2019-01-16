@@ -13,25 +13,25 @@
 <br>
 <h1>Demo</h1>
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab5/Documentation/images/mainPage1.jpeg" height="800" width="400"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Lab5/Documentation/images/mainPage1.jpeg" height="800" width="400"/>
 <p><b>Main Page A: </b>This shows how the main page looks like for Lab 5. The user has to press "Choose Photo" to access the Gallery of the Phone. From there there the user selects a photo that is either downloaded or taken with the camera.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab5/Documentation/images/mainPage2.jpeg" height="800" width="400"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Lab5/Documentation/images/mainPage2.jpeg" height="800" width="400"/>
 <p><b>Gallery Part A: </b>This shows that the user can access the Android Phone Gallery and select photos.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab5/Documentation/images/mainPage3.PNG" height="160" width="400" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Lab5/Documentation/images/mainPage3.PNG" height="160" width="400" />
 <p><b>Gallery Part B: </b>As can be seen here, the user can select a photo from the Gallery. In this situation, I will select the photo of the pizza.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab5/Documentation/images/mainPage4.jpeg" height="800" width="400"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Lab5/Documentation/images/mainPage4.jpeg" height="800" width="400"/>
 <p><b>Main Page B: </b>As can be seen, the user can now view the image that was selected as well as show the word that was taken from Clarifai. The concept that was retrieved for this item was "pizza". It displays that under the phrase: "Search Word: ". The user will then click on the button "Search Item" to go to next activity.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab5/Documentation/images/mainPage5.jpeg" height="800" width="400"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Lab5/Documentation/images/mainPage5.jpeg" height="800" width="400"/>
 <p><b>Location Page A: </b>This shows the default location of the Location Page. The user is supposed to enter a City and State of the location of their choice.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab5/Documentation/images/mainPage6.jpeg" height="800" width="400"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Lab5/Documentation/images/mainPage6.jpeg" height="800" width="400"/>
 <p><b>Location Page B: </b>In this example the user posts the city and state. In this example it was "Lawrence" and "KS".</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab5/Documentation/images/mainPage67.jpeg" height="800" width="400"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Lab5/Documentation/images/mainPage67.jpeg" height="800" width="400"/>
 <p><b>Result Page A: </b>The result displays the store which is "HyVee Food & Drug" and the address, which is "3504 Clinton Parkway". It also shows the item, descriptions, category (the category or genre the item relates to), and the aisle (which is where the item is located in at the store).</p>
 
 <h1>Links</h1>
-<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab5/Source">Source Code</a><br>
-<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab5/Documentation/images">Images</a><br>
-<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab5/Documentation/Wireframes">Wireframes</a>
+<a href="https://github.com/santosh500/Software-Engineering-Projects/tree/master/Lab5/Source">Source Code</a><br>
+<a href="https://github.com/santosh500/Software-Engineering-Projects/tree/master/Lab5/Documentation/images">Images</a><br>
+<a href="https://github.com/santosh500/Software-Engineering-Projects/tree/master/Lab5/Documentation/Wireframes">Wireframes</a>
 <br>
 <h1>Resources And References</h1>
 
