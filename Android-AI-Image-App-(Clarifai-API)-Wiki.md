@@ -13,7 +13,7 @@
 <br>
 <h1>Demo</h1>
 <br>
-<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Lab5/Documentation/images/mainPage1.jpeg" height="800" width="400"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-AI-Image_Application/Documentation/images/mainPage1.jpeg" height="800" width="400"/>
 <p><b>Main Page A: </b>This shows how the main page looks like for Lab 5. The user has to press "Choose Photo" to access the Gallery of the Phone. From there there the user selects a photo that is either downloaded or taken with the camera.</p>
 <img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Lab5/Documentation/images/mainPage2.jpeg" height="800" width="400"/>
 <p><b>Gallery Part A: </b>This shows that the user can access the Android Phone Gallery and select photos.</p>
