@@ -9,42 +9,42 @@
 <p>As for the application, the user can enter a location using the Google Places API, this contains an autocomplete feature. The user can then select the right option and confirm the location. The location details are then displayed in a separate activity. This was an activity I designed fully, and I used the API functions to execute this in Java. After that, the user can then view the location on a map using features from the Google Maps API.
 <br>
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/RegisterPage.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/RegisterPage.PNG" />
 <p><b>Register Page A: </b>This shows the register page and the fields associated with it. This includes First Name, Last Name, Username, Password.</p>
 
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/RegisterPage2.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/RegisterPage2.PNG" />
 <p><b>Register Page B: </b>This shows the register page when it is filled with actual fields. The Username is "santosh500" and the Password is "paulsantosh". That is important for Login.</p>
 <br>
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/LoginPage1.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/LoginPage1.PNG" />
 <p><b>Login Page A: </b>This shows when the wrong credentials are entered. As can be seen, a Toast comes up that shows "Login Failed". This is because I entered "santosh50".</p>
 <br>
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleSignIn2.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/GoogleSignIn2.PNG" />
 <p><b>Google Sign-In A: </b>This shows what happens when you click on the "Sign In with Google" button. The OAuth 2.0 is verified and it gives the user the ability to login with User.</p>
 <br>
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleSignIn.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/GoogleSignIn.PNG" />
 <p><b>Google Sign-In B: </b>This shows that the user can login with a previously login account. In this situation I am able to login with my Gmail: santosh41690@gmail.com. Therefore it shows that the Google Sign In works efficiently. </p>
 <br>
 
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication1.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/GoogleApplication1.PNG" />
 <p><b>Application Page A: </b>Upon successfull Login, it navigates the user to the Application page. This was created using the API's Google Places and Google Maps API Business/Google Maps API from the developers.google website.</p>
 
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication2.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/GoogleApplication2.PNG" />
 <p><b>Application Page B: </b>The user can enter a location using the Google Places API, this image demonstrates the autocomplete feature associated with it because when the user types "UMKC" it shows the several options including "University of Missour-Kansas City".</p>
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication3.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/GoogleApplication3.PNG" />
 <p><b>Application Page C: </b>The user can then select the place as confirmation, as can be seen in this image. This is done using Google Places API.</p>
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication4.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/GoogleApplication4.PNG" />
 <p><b>Application Page D: </b>After the user confims the location, the location details will show up. This includes the name, address, and phone number. It also gives an option to view the location on the map.</p>
 <br>
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab4/Documentation/images/GoogleApplication5.PNG" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Android-Google_Application/Documentation/images/GoogleApplication5.PNG" />
 <p><b>Application Page E: </b>The map displays the location, as can be seen in the image. This page also gives the option to go back to the original application page, with the button: "Back to Search".</p>
 
 <p><b>Wireframe Location: </b>https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab4/Documentation/WireFrames</p>
