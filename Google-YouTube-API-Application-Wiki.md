@@ -3,19 +3,19 @@
 <p>Since API's were used throughout the Lab, a lot of code was reused from other online resources. These locations of the code is shown in the source code and referenced towards the bottom of the Lab Report, as well as the README (Resources and References).</p>
 <br>
 <h1>Login Application</h1>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage1.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/loginPage1.png"/>
 <p><b>Login Application A.</b> This displays the base of how the Login Application looks. Since the lab instructions said to choose one of the "Social Networking Services", it was decided to use Google Developers Sign-In API. </p> 
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage2.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/loginPage2.png"/>
 <p><b>Login Application B.</b> This shows when the user clicks on the Google Sign-In button under the title "Sign in with Google". As can be seen the automatic login shows up.</p> 
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage3.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/loginPage3.png"/>
 <p><b>Login Application C.</b> This shows the next pop-up window for the password from Login Application B.</p> 
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage4.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/loginPage4.png"/>
 <p><b>Login Application D.</b> This shows the Google Sign In button when the user is logged in. As can be seen, it says "Signed In"</p> 
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/loginPage5.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/loginPage5.png"/>
 <p><b>Login Application E.</b> This shows the Google Sign In button after the user clicks the "Sign Out Google" button. As can be seen it signed the user out and displays "Sign In".</p> 
 
 <p><b>OAuth 2.0 Information for Login Application</b></p>
@@ -30,31 +30,31 @@
 <br>
 <p>For the YouTube Data feature, I created a button to display the top trending video based on view count. The same word the user inputs in the input box, which was translated can also trigger the top trended video. That was the assumption from the instructions. There was source code used in this was from an online resource. Those references are located below and in the code I wrote. In the used source code, there was a reference to display this. That code was only used for it's functions to display the video. I utilized that in my mashupPage.html page. It was assumed that "top-trending" was a sign of highest view count.Therefore view count was used as the parameter.  A YouTube Data API key was obtained from the Google Developers console.</p>
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/mashup1.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/mashup1.png"/>
 <p><b>Mashup Application A.</b> This shows the Mashup application look. As can be seen, it contains a UI interface for a word, a dropdown for language choice, and a button for YouTube searches.</p> 
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/mashup2.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/mashup2.png"/>
 <p><b>Mashup Application B.</b> This shows how a user can enter a word or sentence in the box. In this example, the word "car" is used.</p> 
 
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/translate1.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/translate1.png"/>
 <p><b>Translation Application A.</b> This shows how a user can select several choices of languages from the Google Translate API.</p> 
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/translate2.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/translate2.png"/>
 <p><b>Translation Application B.</b> This shows when the user translates the word, which is tranlated car to "coche" from English to Spanish.</p> 
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/youtube1.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/youtube1.png"/>
 <p><b>YouTube Application A.</b> This shows what happens when the user clicks the "Search YouTube" button. As a result, it displays the top trending video. The result shown is verified when searching the "view count" filter on YouTube.</p> 
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/youtube2.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/youtube2.png"/>
 <p><b>YouTube Application B.</b> This shows the highest viewed video on YouTube for the word "car". This was filtered by "View count". As can be seen, this is the same video that displayed from my mashup application. Therefore, this shows my YouTube feature worked correctly.</p> 
 <br>
 <p><b>Bonus Parts</b></p>
 <p>Arabic translation of "car"</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/bonus_arabic.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/bonus_arabic.png"/>
 <br>
 <p>Hindi translation of "car"</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/bonus_hindi.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/bonus_hindi.png"/>
 
 
 <p><b>Credentials (API Key) for YouTube Mashup Application</b></p>
@@ -63,9 +63,9 @@
 <br>
 
 <p><b>WireFrames</b></p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/WireFrames/Mashup%20Wire%20Frame.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/WireFrames/Mashup%20Wire%20Frame.png"/>
 <br>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab3/Documentation/images/WireFrames/WireFrame%20Login%20Page.png"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Google-YouTube_Application/Documentation/images/WireFrames/WireFrame%20Login%20Page.png"/>
 <br>
 <p><b>References and Resources (references can also be found in README.txt file in Lab 3 [https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab3]) </b></p>
 <p>Google Developers Console: Received the Login key, ID, secret, and URI setup https://console.developers.google.com/apis/</p>
