@@ -29,9 +29,9 @@
 <p><b>Result Page A: </b>The result displays the store which is "HyVee Food & Drug" and the address, which is "3504 Clinton Parkway". It also shows the item, descriptions, category (the category or genre the item relates to), and the aisle (which is where the item is located in at the store).</p>
 
 <h1>Links</h1>
-<a href="https://github.com/santosh500/Software-Engineering-Projects/tree/master/Lab5/Source">Source Code</a><br>
-<a href="https://github.com/santosh500/Software-Engineering-Projects/tree/master/Lab5/Documentation/images">Images</a><br>
-<a href="https://github.com/santosh500/Software-Engineering-Projects/tree/master/Lab5/Documentation/Wireframes">Wireframes</a>
+<a href="https://github.com/santosh500/Software-Engineering-Projects/tree/master/Android-AI-Image_Application/Source">Source Code</a><br>
+<a href="https://github.com/santosh500/Software-Engineering-Projects/tree/master/Android-AI-Image_Application/Documentation/images">Images</a><br>
+<a href="https://github.com/santosh500/Software-Engineering-Projects/tree/master/Android-AI-Image_Application/Documentation/Wireframes">Wireframes</a>
 <br>
 <h1>Resources And References</h1>
 
