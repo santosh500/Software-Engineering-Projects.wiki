@@ -22,7 +22,7 @@
 <p><b>YSlow Result B: </b>This shows the Components Results for YSlow. This displays the types of documents, images, and files associated with YSlow.</p>
 <img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/web5.png" />
 <p><b>YSlow Result C: </b>This shows the Statistics Results for YSlow. This displays the total weight of the HTTP Requests. As can be seen, a lot of it is being utilized from JavaScript.</p>
-<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/mageDeployed.jpeg" height="800" width="400"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/imageDeployed.jpeg" height="800" width="400"/>
 <p><b>Image Deployed on Device: </b>This shows that the image was successfully deployed on my Android Device. It shows by the Ionic application icon: CS551_Lab7.</p>
 <br>
 <h1>Links</h1>
