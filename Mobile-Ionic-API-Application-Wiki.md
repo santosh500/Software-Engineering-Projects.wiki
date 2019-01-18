@@ -26,8 +26,8 @@
 <p><b>Image Deployed on Device: </b>This shows that the image was successfully deployed on my Android Device. It shows by the Ionic application icon: CS551_Lab7.</p>
 <br>
 <h1>Links</h1>
-<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab7/Source">Source Code</a><br>
-<a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab7/Documentation/img">Images</a><br>
+<a href="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Source">Source Code</a><br>
+<a href="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img">Images</a><br>
 
 <h1>Resources And References</h1>
 <p>Code and practices were derived from these resources.</p>
