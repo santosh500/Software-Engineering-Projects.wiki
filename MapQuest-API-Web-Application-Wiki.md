@@ -29,7 +29,7 @@
 
 
 
-<b>Wireframes: </b>Can be viewed in <a>https://github.com/santosh500/CS5551_PaulCharles_labassignments/tree/master/Lab2/Documentation/images/WireFrameImages
+<b>Wireframes: </b>Can be viewed in <a>https://github.com/santosh500/Software-Engineering-Projects/tree/master/MapQuest-Web_Application/Documentation/images/WireFrameImages
 </a>
 <p>Example of WireFrame: </p>
 <img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/MapQuest-Web_Application/Documentation/images/WireFrameImages/Main%20Page.png" />
