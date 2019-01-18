@@ -4,25 +4,25 @@
 <br>
 <p></p>
 <h1>Demo</h1>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/Image1.jpeg" height="700" width="360"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/Image1.jpeg" height="700" width="360"/>
 <p><b>Android Device Prompt A: </b>This shows the prompt that says "Enter Your name". As a result, the user will input their name.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/nameFill.jpeg" height="700" width="360"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/nameFill.jpeg" height="700" width="360"/>
 <p><b>Android Device Prompt B: </b>This shows the user inputting a value for their name. As a result the user put the name "Paul Charles".</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/FinalResult.jpeg" height="700" width="360"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/FinalResult.jpeg" height="700" width="360"/>
 <p><b>Android Device Display: </b>This shows the result from the prompt. As a result, it displays "Hello Paul Charles".</p>
 <br>
 
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/web1.png" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/web1.png" />
 <p><b>Web Device Prompt: </b>This shows the prompt that says "Enter Your name". The user then inputs "Paul Charles".</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/web2.png" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/web2.png" />
 <p><b>Web Device Display: </b>This shows the result from the prompt on the web. As a result, it displays "Hello Paul Charles".</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/web3.png" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/web3.png" />
 <p><b>YSlow Result A: </b>This shows the Grade Results for YSlow. This shows that this application has a grade of C, which means it can use some improvement.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/web4.png" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/web4.png" />
 <p><b>YSlow Result B: </b>This shows the Components Results for YSlow. This displays the types of documents, images, and files associated with YSlow.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/web5.png" />
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/web5.png" />
 <p><b>YSlow Result C: </b>This shows the Statistics Results for YSlow. This displays the total weight of the HTTP Requests. As can be seen, a lot of it is being utilized from JavaScript.</p>
-<img src="https://github.com/santosh500/CS5551_PaulCharles_labassignments/blob/master/Lab7/Documentation/img/imageDeployed.jpeg" height="800" width="400"/>
+<img src="https://github.com/santosh500/Software-Engineering-Projects/blob/master/Mobile-Ionic-API_Application/Documentation/img/mageDeployed.jpeg" height="800" width="400"/>
 <p><b>Image Deployed on Device: </b>This shows that the image was successfully deployed on my Android Device. It shows by the Ionic application icon: CS551_Lab7.</p>
 <br>
 <h1>Links</h1>
